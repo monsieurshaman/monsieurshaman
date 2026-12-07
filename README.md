@@ -54,7 +54,9 @@ Ho Lee Sheet
 # notes?
 
 best on front-end, like designing stuff for the web but also a dedicated designer on canva, not well on back-end (serverless is best)
+
 i mainly use Claude, Qwen, Deepseek, ChatGPT for most coding but i review them before i could ship them (don't think of AI slop stuff tho, AI-assisted work)
+
 i exist on discord too! same handle @monsieurshaman, look for one that its pfp is the same as my github's and account age august 31, 2021
 
 now let me sleep before you'd want to question me
